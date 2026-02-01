@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Status Monitor</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>GitHub Status</h1>
+            <p class="subtitle">Real-Time System Monitor</p>
+        </header>
+
+        <div class="control-panel">
+            <div class="status-indicator">
+                <div class="pulse-dot" id="systemPulse"></div>
+                <span id="systemStatus">Ready to check status</span>
+            </div>
+            <button class="refresh-btn" id="refreshBtn">Get Status</button>
+        </div>
+
+        <div id="statusContainer" class="status-grid"></div>
+        <div id="timestamp" class="timestamp"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
